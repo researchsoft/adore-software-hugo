@@ -2,7 +2,7 @@
 title: "Committing to sustainable research software with ADORE"
 date: 2026-12-17
 draft: false
-summary: "Committing to sustainable research software with ADORE."
+summary: "In the blog post Committing to sustainable research software with ADORE, Lieke de Boer, Carlos Martinez-Ortiz, and Marta Teperek share insights from a Birds of a Feather session held at the International Research Software Conference (IRSC26) in Sheffield in September."
 categories:
   - News
 tags:
