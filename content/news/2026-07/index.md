@@ -2,7 +2,7 @@
 title: "Dutch ADORE.software signatories share progress"
 date: 2026-07-07
 draft: false
-summary: "Dutch ADORE.software signatories share progress."
+summary: "A few years after the launch of the Amsterdam Declaration on Funding Research Software Sustainability (ADORE.software), Dutch signatories gathered at the Netherlands eScience Center to take stock of what has been achieved — and what work remains ahead."
 categories:
   - News
 tags:
